@@ -9,7 +9,7 @@ import { useSettingsStore } from '@store';
 
 function SettingsPage() {
   const { t } = useTranslation('settings');
-  const { theme, fontSize, auto_save, isLoading } = useSettingsStore();
+  const { theme, font_size, auto_save, isLoading } = useSettingsStore();
 
   return (
     <div className="min-h-screen bg-background p-6">
@@ -51,7 +51,7 @@ function SettingsPage() {
                 type="range"
                 min="12"
                 max="20"
-                defaultValue={fontSize}
+                defaultValue={font_size}
                 className="w-full"
               />
             </div>

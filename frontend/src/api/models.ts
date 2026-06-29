@@ -3,7 +3,7 @@
  */
 
 import { apiClient } from './client';
-import { ModelMetadata } from '@types/models';
+import type { ModelMetadata } from '../types/models';
 
 /**
  * Get all available models

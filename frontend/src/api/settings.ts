@@ -3,7 +3,7 @@
  */
 
 import { apiClient } from './client';
-import { Settings } from '@types/models';
+import type { Settings } from '../types/models';
 
 /**
  * Get current settings

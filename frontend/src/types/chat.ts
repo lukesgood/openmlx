@@ -2,7 +2,11 @@
  * Chat state and UI type definitions
  */
 
-import { Message, Conversation } from './api';
+import type { Message, Conversation } from './api';
+
+export interface ConversationWithMessages extends Conversation {
+  messages: Message[];
+}
 
 export interface ChatState {
   conversations: Conversation[];
@@ -11,10 +15,6 @@ export interface ChatState {
   isLoading: boolean;
   error: string | null;
   streamingMessage: string;
-}
-
-export interface ConversationWithMessages extends Conversation {
-  messages: Message[];
 }
 
 export interface ChatStore extends ChatState {

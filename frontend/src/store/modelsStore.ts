@@ -3,8 +3,8 @@
  */
 
 import { create } from 'zustand';
-import { ModelMetadata, ModelsStore } from '@types/models';
-import * as modelsApi from '@api/models';
+import type { ModelMetadata, ModelsStore } from '../types/models';
+import * as modelsApi from '../api/models';
 
 const initialState = {
   models: [],

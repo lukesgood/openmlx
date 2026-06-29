@@ -20,7 +20,7 @@
       "@/*": ["src/*"],
       "@components/*": ["src/components/*"],
       "@pages/*": ["src/pages/*"],
-      "@store/*": ["src/store/*"],
+      "@store": ["src/store/index.ts"],
       "@api/*": ["src/api/*"],
       "@hooks/*": ["src/hooks/*"],
       "@types/*": ["src/types/*"],

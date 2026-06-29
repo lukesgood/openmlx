@@ -4,8 +4,8 @@
 
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { Settings, SettingsStore } from '@types/models';
-import * as settingsApi from '@api/settings';
+import type { Settings, SettingsStore } from '../types/models';
+import * as settingsApi from '../api/settings';
 
 const initialState: Settings & { isLoading: boolean; error: string | null } = {
   theme: 'system',
