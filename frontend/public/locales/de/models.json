@@ -1,0 +1,31 @@
+{
+  "title": "Models",
+  "available": "Available Models",
+  "downloaded": "Downloaded Models",
+  "noModels": "No models available",
+  "noDownloaded": "No models downloaded",
+  "downloadModel": "Download Model",
+  "deleteModel": "Delete Model",
+  "modelDetails": "Model Details",
+  "name": "Name",
+  "description": "Description",
+  "size": "Size",
+  "quantization": "Quantization",
+  "downloaded": "Downloaded",
+  "path": "Path",
+  "download": "Download",
+  "delete": "Delete",
+  "downloading": "Downloading",
+  "downloadProgress": "Download Progress",
+  "errors": {
+    "failedToLoad": "Failed to load models",
+    "failedToDownload": "Failed to download model",
+    "failedToDelete": "Failed to delete model"
+  },
+  "status": {
+    "available": "Available",
+    "downloading": "Downloading",
+    "downloaded": "Downloaded",
+    "error": "Error"
+  }
+}
