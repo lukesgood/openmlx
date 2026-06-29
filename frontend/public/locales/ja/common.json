@@ -1,6 +1,48 @@
 {
   "app": {
     "name": "OpenMLX",
-    "description": "オープン機械学習エクスペリエンス"
+    "description": "Open Machine Learning Experience"
+  },
+  "nav": {
+    "chat": "Chat",
+    "models": "Models",
+    "prompts": "Prompts",
+    "settings": "Settings"
+  },
+  "buttons": {
+    "send": "Send",
+    "save": "Save",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "create": "Create",
+    "edit": "Edit",
+    "download": "Download",
+    "upload": "Upload",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish"
+  },
+  "labels": {
+    "name": "Name",
+    "description": "Description",
+    "type": "Type",
+    "status": "Status",
+    "created": "Created",
+    "updated": "Updated",
+    "language": "Language"
+  },
+  "messages": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "confirmation": "Are you sure?"
+  },
+  "errors": {
+    "notFound": "Not found",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Forbidden",
+    "serverError": "Server error",
+    "networkError": "Network error",
+    "validation": "Validation error"
   }
 }

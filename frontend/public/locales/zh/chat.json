@@ -1,0 +1,28 @@
+{
+  "title": "Chat",
+  "newChat": "New Chat",
+  "conversations": "Conversations",
+  "noConversations": "No conversations yet",
+  "selectModel": "Select a model",
+  "systemPrompt": "System Prompt",
+  "placeholder": "Type your message here...",
+  "send": "Send Message",
+  "deleteConversation": "Delete Conversation",
+  "renameConversation": "Rename Conversation",
+  "pinConversation": "Pin Conversation",
+  "unpinConversation": "Unpin Conversation",
+  "newConversation": "New Conversation",
+  "conversationTitle": "Conversation Title",
+  "enterTitle": "Enter conversation title",
+  "messages": {
+    "user": "You",
+    "assistant": "Assistant",
+    "empty": "No messages yet"
+  },
+  "errors": {
+    "failedToSend": "Failed to send message",
+    "failedToLoad": "Failed to load conversation",
+    "failedToCreate": "Failed to create conversation",
+    "failedToDelete": "Failed to delete conversation"
+  }
+}
