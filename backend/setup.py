@@ -16,6 +16,7 @@ setup(
         "huggingface-hub==0.19.0",
         "python-multipart==0.0.6",
         "aiofiles==23.2.1",
+        "sqlalchemy>=2.0.0",
     ],
     entry_points={
         "console_scripts": [
