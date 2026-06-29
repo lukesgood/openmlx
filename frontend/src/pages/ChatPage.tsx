@@ -34,7 +34,7 @@ function ChatPage() {
               {conversations.length === 0 ? (
                 <p className="text-sm text-muted-foreground">{t('noConversations')}</p>
               ) : (
-                conversations.map((conv) => (
+                conversations.map((conv: any) => (
                   <div
                     key={conv.id}
                     className={`rounded-md p-2 text-sm cursor-pointer hover:bg-secondary-foreground ${
@@ -59,7 +59,7 @@ function ChatPage() {
                   {messages.length === 0 ? (
                     <p className="text-center text-muted-foreground">{t('messages.empty')}</p>
                   ) : (
-                    messages.map((msg, idx) => (
+                    messages.map((msg: any, idx: number) => (
                       <div
                         key={idx}
                         className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}

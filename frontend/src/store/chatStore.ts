@@ -3,9 +3,9 @@
  */
 
 import { create } from 'zustand';
-import { Message, Conversation } from '@types/api';
-import { ChatStore, ConversationWithMessages } from '@types/chat';
-import * as chatApi from '@api/chat';
+import type { Message, Conversation } from '../types/api';
+import type { ChatStore, ConversationWithMessages } from '../types/chat';
+import * as chatApi from '../api/chat';
 
 const initialState = {
   conversations: [],

@@ -5,7 +5,6 @@
 
 import { app, BrowserWindow, ipcMain, Menu } from 'electron';
 import * as path from 'path';
-import * as isDev from 'electron-is-dev';
 import { spawn, ChildProcess } from 'child_process';
 import { ensurePythonBackend } from './utils/pythonProcess';
 import { getPlatformPaths } from './utils/platformPaths';
@@ -22,12 +21,12 @@ const createWindow = () => {
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,
-      enableRemoteModule: false,
       preload: path.join(__dirname, 'preload.ts'),
     },
     icon: path.join(__dirname, '../public/icon.png'),
   });
 
+  const isDev = process.env.NODE_ENV === 'development';
   const startUrl = isDev
     ? 'http://localhost:5173'
     : `file://${path.join(__dirname, '../dist/index.html')}`;

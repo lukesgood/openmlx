@@ -3,9 +3,6 @@ import { I18nextProvider } from 'react-i18next';
 import i18n from '@/i18n/config';
 import { useSettingsStore, useModelsStore } from '@store';
 import ChatPage from '@pages/ChatPage';
-import ModelsPage from '@pages/ModelsPage';
-import PromptsPage from '@pages/PromptsPage';
-import SettingsPage from '@pages/SettingsPage';
 
 function App() {
   const { fetchSettings } = useSettingsStore();

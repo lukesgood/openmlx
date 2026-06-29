@@ -25,7 +25,7 @@ export interface Settings {
   default_model?: string;
   auto_save: boolean;
   font_size: number;
-  language: string;
+  language?: string;
   other: Record<string, unknown>;
 }
 

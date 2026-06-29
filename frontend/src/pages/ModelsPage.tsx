@@ -11,8 +11,8 @@ function ModelsPage() {
   const { t } = useTranslation('models');
   const { models, isLoading } = useModelsStore();
 
-  const downloadedModels = models.filter((m) => m.downloaded);
-  const availableModels = models.filter((m) => !m.downloaded);
+  const downloadedModels = models.filter((m: any) => m.downloaded);
+  const availableModels = models.filter((m: any) => !m.downloaded);
 
   return (
     <div className="min-h-screen bg-background p-6">
@@ -27,7 +27,7 @@ function ModelsPage() {
           {downloadedModels.length === 0 ? (
             <p className="text-muted-foreground">{t('noDownloaded')}</p>
           ) : (
-            downloadedModels.map((model) => (
+            downloadedModels.map((model: any) => (
               <div key={model.model_id} className="rounded-lg border border-border bg-card p-4">
                 <h3 className="font-semibold">{model.name}</h3>
                 <p className="text-sm text-muted-foreground">{model.description}</p>
@@ -45,7 +45,7 @@ function ModelsPage() {
           {availableModels.length === 0 ? (
             <p className="text-muted-foreground">{t('noModels')}</p>
           ) : (
-            availableModels.map((model) => (
+            availableModels.map((model: any) => (
               <div key={model.model_id} className="rounded-lg border border-border bg-card p-4">
                 <h3 className="font-semibold">{model.name}</h3>
                 <p className="text-sm text-muted-foreground">{model.description}</p>

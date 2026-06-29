@@ -3,7 +3,7 @@
  */
 
 import { apiClient } from './client';
-import { ChatRequest, ChatResponse, ConversationWithMessages, Conversation, Message } from '@types/api';
+import type { ChatRequest, ChatResponse, ConversationWithMessages, Conversation, Message } from '../types/api';
 
 /**
  * Get all conversations for the user

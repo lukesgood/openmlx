@@ -36,10 +36,13 @@ function getPythonBackendPath(): string {
  */
 async function isBackendHealthy(): Promise<boolean> {
   try {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000);
     const response = await fetch(`${BACKEND_URL}/health`, {
       method: 'GET',
-      timeout: 5000,
+      signal: controller.signal,
     });
+    clearTimeout(timeoutId);
     return response.ok;
   } catch {
     return false;
@@ -83,39 +86,39 @@ function spawnPythonBackend(): ChildProcess {
     PORT: String(BACKEND_PORT),
   };
 
-  let process: ChildProcess;
+  let childProcess: ChildProcess;
 
   if (process.platform === 'win32' && !backendPath.endsWith('.py')) {
     // Windows executable
-    process = spawn(backendPath, [], { env });
+    childProcess = spawn(backendPath, [], { env });
   } else {
     // Python script
-    process = spawn(pythonExe, [backendPath], { env });
+    childProcess = spawn(pythonExe, [backendPath], { env });
   }
 
   // Handle stdout
-  process.stdout?.on('data', (data) => {
+  childProcess.stdout?.on('data', (data) => {
     console.log(`[Python Backend] ${data.toString().trim()}`);
   });
 
   // Handle stderr
-  process.stderr?.on('data', (data) => {
+  childProcess.stderr?.on('data', (data) => {
     console.error(`[Python Backend Error] ${data.toString().trim()}`);
   });
 
   // Handle process exit
-  process.on('exit', (code) => {
+  childProcess.on('exit', (code) => {
     console.log(`Python backend process exited with code ${code}`);
     pythonProcess = null;
   });
 
   // Handle process error
-  process.on('error', (error) => {
+  childProcess.on('error', (error) => {
     console.error('Failed to start Python backend:', error);
     pythonProcess = null;
   });
 
-  return process;
+  return childProcess;
 }
 
 /**

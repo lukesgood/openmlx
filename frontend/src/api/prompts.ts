@@ -3,7 +3,7 @@
  */
 
 import { apiClient } from './client';
-import { PromptTemplate } from '@types/models';
+import type { PromptTemplate } from '../types/models';
 
 /**
  * Get all prompt templates
